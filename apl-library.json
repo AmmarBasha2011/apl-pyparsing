@@ -1,0 +1,20 @@
+{
+  "name": "pyparsing",
+  "package": "pyparsing",
+  "version": "1.0.0",
+  "title": "مكتبة pyparsing — تحليل النصوص وبناء القواعد النحوية للغة APL",
+  "description": "تحليل النصوص وبناء القواعد النحوية. كلمات عربية للغة APL تلف حزمة pyparsing.",
+  "entry": "pyparsing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyparsing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyparsing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyparsing"
+}
