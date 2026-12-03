@@ -24,7 +24,7 @@ pip install pyparsing
 
 ## الكلمات اللي بتضيفها
 
-**280 عنصراً عربياً** (الدوال: 278، الثوابت: 2).
+**271 عنصراً عربياً** (الدوال: 269، الثوابت: 2).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -35,7 +35,6 @@ pip install pyparsing
 | `بايبارسنج_اكتيونس_فقط_ونك_ريسيت` | `pyparsing.actions.OnlyOnce.reset` | دالة |
 | `بايبارسنج_اكتيونس_ويث_اتريبوت` | `pyparsing.actions.with_attribute` | دالة |
 | `بايبارسنج_اكتيونس_ويث_كلاس` | `pyparsing.actions.with_class` | دالة |
-| `بايبارسنج_تولس_كفت_بيبارسينج_بيب_8_ناميس_حدّث_سبيسيال_تشانجيس` | `pyparsing.tools.cvt_pyparsing_pep8_names.update_special_changes` | دالة |
 | `بايبارسنج_ريسولتس_بارس_ريسولتس` | `pyparsing.results.ParseResults` | دالة |
 | `بايبارسنج_ريسولتس_بارس_ريسولتس_أدرج` | `pyparsing.results.ParseResults.insert` | دالة |
 | `بايبارسنج_ريسولتس_بارس_ريسولتس_ألحق` | `pyparsing.results.ParseResults.append` | دالة |
@@ -58,7 +57,6 @@ pip install pyparsing
 | `بايبارسنج_ريسولتس_بارس_ريسولتس_مدّد` | `pyparsing.results.ParseResults.extend` | دالة |
 | `بايبارسنج_ريسولتس_بارس_ريسولتس_مفاتيح` | `pyparsing.results.ParseResults.keys` | دالة |
 | `بايبارسنج_ريسولتس_بارس_ريسولتس_هاسكيس` | `pyparsing.results.ParseResults.haskeys` | دالة |
-| `بايبارسنج_شو_بيست_براكتيسيس` | `pyparsing.show_best_practices` | دالة |
 | `بايبارسنج_فيرسيون_معلومات` | `pyparsing.version_info` | دالة |
 | `بايبارسنج_كور_أغلق_طابق` | `pyparsing.core.CloseMatch` | دالة |
 | `بايبارسنج_كور_أغلق_طابق_بارس_يمبل` | `pyparsing.core.CloseMatch.parseImpl` | دالة |
@@ -107,7 +105,6 @@ pip install pyparsing
 | `بايبارسنج_كور_بارسير_يليمينت_ترانسفورم_نص_2` | `pyparsing.core.ParserElement.transform_string` | دالة |
 | `بايبارسنج_كور_بارسير_يليمينت_تري_بارس` | `pyparsing.core.ParserElement.tryParse` | دالة |
 | `بايبارسنج_كور_بارسير_يليمينت_تري_بارس_2` | `pyparsing.core.ParserElement.try_parse` | دالة |
-| `بايبارسنج_كور_بارسير_يليمينت_ديسابل_ميمويزاتيون` | `pyparsing.core.ParserElement.disableMemoization` | دالة |
 | `بايبارسنج_كور_بارسير_يليمينت_ديسابل_ميمويزاتيون_2` | `pyparsing.core.ParserElement.disable_memoization` | دالة |
 | `بايبارسنج_كور_بارسير_يليمينت_ريسيت_ذاكرة_مؤقتة` | `pyparsing.core.ParserElement.resetCache` | دالة |
 | `بايبارسنج_كور_بارسير_يليمينت_ريسيت_ذاكرة_مؤقتة_2` | `pyparsing.core.ParserElement.reset_cache` | دالة |
@@ -160,7 +157,6 @@ pip install pyparsing
 | `بايبارسنج_كور_بريسيديد_حسب` | `pyparsing.core.PrecededBy` | دالة |
 | `بايبارسنج_كور_بريسيديد_حسب_بارس_يمبل` | `pyparsing.core.PrecededBy.parseImpl` | دالة |
 | `بايبارسنج_كور_بوسيتيون_توكين` | `pyparsing.core.PositionToken` | دالة |
-| `بايبارسنج_كور_تاج` | `pyparsing.core.Tag` | دالة |
 | `بايبارسنج_كور_تراك_بارس_اكتيون` | `pyparsing.core.trace_parse_action` | دالة |
 | `بايبارسنج_كور_تشارس_نوت_ين` | `pyparsing.core.CharsNotIn` | دالة |
 | `بايبارسنج_كور_تشارس_نوت_ين_بارس_يمبل` | `pyparsing.core.CharsNotIn.parseImpl` | دالة |
@@ -286,15 +282,10 @@ pip install pyparsing
 | `بايبارسنج_هيلبيرس_ينفيكس_نوتاتيون` | `pyparsing.helpers.infix_notation` | دالة |
 | `بايبارسنج_وتيل_LRU_ميمو` | `pyparsing.util.LRUMemo` | دالة |
 | `بايبارسنج_وتيل_LRU_ميمو_امسح` | `pyparsing.util.LRUMemo.clear` | دالة |
-| `بايبارسنج_وتيل_ديبريكات_ارجومينت` | `pyparsing.util.deprecate_argument` | دالة |
 | `بايبارسنج_وتيل_ريبلاسيد_حسب_بيب_8` | `pyparsing.util.replaced_by_pep8` | دالة |
-| `بايبارسنج_وتيل_ماك_كومبريسيد_ري` | `pyparsing.util.make_compressed_re` | دالة |
 | `بايبارسنج_وتيل_ونباونديد_ميمو` | `pyparsing.util.UnboundedMemo` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء` | `pyparsing.exceptions.ParseBaseException` | دالة |
-| `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_انسخ` | `pyparsing.exceptions.ParseBaseException.copy` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_سطر` | `pyparsing.exceptions.ParseBaseException.line` | دالة |
-| `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_فاوند` | `pyparsing.exceptions.ParseBaseException.found` | دالة |
-| `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_فورماتيد_ميساج` | `pyparsing.exceptions.ParseBaseException.formatted_message` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_كول` | `pyparsing.exceptions.ParseBaseException.col` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_كولومن` | `pyparsing.exceptions.ParseBaseException.column` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_لينينو` | `pyparsing.exceptions.ParseBaseException.lineno` | دالة |
