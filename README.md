@@ -24,7 +24,7 @@ pip install pyparsing
 
 ## الكلمات اللي بتضيفها
 
-**271 عنصراً عربياً** (الدوال: 269، الثوابت: 2).
+**267 عنصراً عربياً** (الدوال: 265، الثوابت: 2).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -173,13 +173,13 @@ pip install pyparsing
 | `بايبارسنج_كور_ديسابل_دياج` | `pyparsing.core.disable_diag` | دالة |
 | `بايبارسنج_كور_ديليميتيد_قائمة` | `pyparsing.core.DelimitedList` | دالة |
 | `بايبارسنج_كور_ريجيكس` | `pyparsing.core.Regex` | دالة |
-| `بايبارسنج_كور_ريجيكس_انسخ` | `pyparsing.core.Regex.copy` | دالة |
 | `بايبارسنج_كور_ريجيكس_بارس_يمبل` | `pyparsing.core.Regex.parseImpl` | دالة |
 | `بايبارسنج_كور_ريجيكس_بارس_يمبل_اس_جمّع_قائمة` | `pyparsing.core.Regex.parseImplAsGroupList` | دالة |
 | `بايبارسنج_كور_ريجيكس_بارس_يمبل_اس_طابق` | `pyparsing.core.Regex.parseImplAsMatch` | دالة |
 | `بايبارسنج_كور_ريجيكس_ري` | `pyparsing.core.Regex.re` | دالة |
 | `بايبارسنج_كور_ريجيكس_ري_طابق` | `pyparsing.core.Regex.re_match` | دالة |
 | `بايبارسنج_كور_ريجيكس_سوب` | `pyparsing.core.Regex.sub` | دالة |
+| `بايبارسنج_كور_ريجيكس_مي_ريتورن_يمبتي` | `pyparsing.core.Regex.mayReturnEmpty` | دالة |
 | `بايبارسنج_كور_زيرو_ور_مور` | `pyparsing.core.ZeroOrMore` | دالة |
 | `بايبارسنج_كور_زيرو_ور_مور_بارس_يمبل` | `pyparsing.core.ZeroOrMore.parseImpl` | دالة |
 | `بايبارسنج_كور_سرانج` | `pyparsing.core.srange` | دالة |
@@ -219,7 +219,6 @@ pip install pyparsing
 | `بايبارسنج_كور_كاسيليس_ليتيرال` | `pyparsing.core.CaselessLiteral` | دالة |
 | `بايبارسنج_كور_كاسيليس_ليتيرال_بارس_يمبل` | `pyparsing.core.CaselessLiteral.parseImpl` | دالة |
 | `بايبارسنج_كور_كلمة` | `pyparsing.core.Word` | دالة |
-| `بايبارسنج_كور_كلمة_انسخ` | `pyparsing.core.Word.copy` | دالة |
 | `بايبارسنج_كور_كلمة_بارس_يمبل` | `pyparsing.core.Word.parseImpl` | دالة |
 | `بايبارسنج_كور_كلمة_بارس_يمبل_ريجيكس` | `pyparsing.core.Word.parseImpl_regex` | دالة |
 | `بايبارسنج_كور_كلمة_بدء` | `pyparsing.core.WordStart` | دالة |
@@ -284,11 +283,8 @@ pip install pyparsing
 | `بايبارسنج_وتيل_LRU_ميمو_امسح` | `pyparsing.util.LRUMemo.clear` | دالة |
 | `بايبارسنج_وتيل_ريبلاسيد_حسب_بيب_8` | `pyparsing.util.replaced_by_pep8` | دالة |
 | `بايبارسنج_وتيل_ونباونديد_ميمو` | `pyparsing.util.UnboundedMemo` | دالة |
+| `بايبارسنج_يكسيبتيونس_استثناء_كلمة_ونيكود` | `pyparsing.exceptions.ExceptionWordUnicode` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء` | `pyparsing.exceptions.ParseBaseException` | دالة |
-| `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_سطر` | `pyparsing.exceptions.ParseBaseException.line` | دالة |
-| `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_كول` | `pyparsing.exceptions.ParseBaseException.col` | دالة |
-| `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_كولومن` | `pyparsing.exceptions.ParseBaseException.column` | دالة |
-| `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_لينينو` | `pyparsing.exceptions.ParseBaseException.lineno` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_مارك_ينبوت_سطر` | `pyparsing.exceptions.ParseBaseException.mark_input_line` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_مارك_ينبوتلين` | `pyparsing.exceptions.ParseBaseException.markInputline` | دالة |
 | `بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_يكسبلين` | `pyparsing.exceptions.ParseBaseException.explain` | دالة |
