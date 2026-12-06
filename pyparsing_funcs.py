@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة pyparsing لـ APL.
 
-تحليل النصوص وبناء القواعد النحوية.
+مكتبة pyparsing — تحليل النصوص وبناء القواعد النحوية للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية pyparsing، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -154,13 +154,13 @@ PYPARSING_FUNCS = {
     "بايبارسنج_كور_ديسابل_دياج": "pyparsing.core.disable_diag",
     "بايبارسنج_كور_ديليميتيد_قائمة": "pyparsing.core.DelimitedList",
     "بايبارسنج_كور_ريجيكس": "pyparsing.core.Regex",
-    "بايبارسنج_كور_ريجيكس_انسخ": "pyparsing.core.Regex.copy",
     "بايبارسنج_كور_ريجيكس_بارس_يمبل": "pyparsing.core.Regex.parseImpl",
     "بايبارسنج_كور_ريجيكس_بارس_يمبل_اس_جمّع_قائمة": "pyparsing.core.Regex.parseImplAsGroupList",
     "بايبارسنج_كور_ريجيكس_بارس_يمبل_اس_طابق": "pyparsing.core.Regex.parseImplAsMatch",
     "بايبارسنج_كور_ريجيكس_ري": "pyparsing.core.Regex.re",
     "بايبارسنج_كور_ريجيكس_ري_طابق": "pyparsing.core.Regex.re_match",
     "بايبارسنج_كور_ريجيكس_سوب": "pyparsing.core.Regex.sub",
+    "بايبارسنج_كور_ريجيكس_مي_ريتورن_يمبتي": "pyparsing.core.Regex.mayReturnEmpty",
     "بايبارسنج_كور_زيرو_ور_مور": "pyparsing.core.ZeroOrMore",
     "بايبارسنج_كور_زيرو_ور_مور_بارس_يمبل": "pyparsing.core.ZeroOrMore.parseImpl",
     "بايبارسنج_كور_سرانج": "pyparsing.core.srange",
@@ -200,7 +200,6 @@ PYPARSING_FUNCS = {
     "بايبارسنج_كور_كاسيليس_ليتيرال": "pyparsing.core.CaselessLiteral",
     "بايبارسنج_كور_كاسيليس_ليتيرال_بارس_يمبل": "pyparsing.core.CaselessLiteral.parseImpl",
     "بايبارسنج_كور_كلمة": "pyparsing.core.Word",
-    "بايبارسنج_كور_كلمة_انسخ": "pyparsing.core.Word.copy",
     "بايبارسنج_كور_كلمة_بارس_يمبل": "pyparsing.core.Word.parseImpl",
     "بايبارسنج_كور_كلمة_بارس_يمبل_ريجيكس": "pyparsing.core.Word.parseImpl_regex",
     "بايبارسنج_كور_كلمة_بدء": "pyparsing.core.WordStart",
@@ -265,11 +264,8 @@ PYPARSING_FUNCS = {
     "بايبارسنج_وتيل_LRU_ميمو_امسح": "pyparsing.util.LRUMemo.clear",
     "بايبارسنج_وتيل_ريبلاسيد_حسب_بيب_8": "pyparsing.util.replaced_by_pep8",
     "بايبارسنج_وتيل_ونباونديد_ميمو": "pyparsing.util.UnboundedMemo",
+    "بايبارسنج_يكسيبتيونس_استثناء_كلمة_ونيكود": "pyparsing.exceptions.ExceptionWordUnicode",
     "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء": "pyparsing.exceptions.ParseBaseException",
-    "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_سطر": "pyparsing.exceptions.ParseBaseException.line",
-    "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_كول": "pyparsing.exceptions.ParseBaseException.col",
-    "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_كولومن": "pyparsing.exceptions.ParseBaseException.column",
-    "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_لينينو": "pyparsing.exceptions.ParseBaseException.lineno",
     "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_مارك_ينبوت_سطر": "pyparsing.exceptions.ParseBaseException.mark_input_line",
     "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_مارك_ينبوتلين": "pyparsing.exceptions.ParseBaseException.markInputline",
     "بايبارسنج_يكسيبتيونس_بارس_أساس_استثناء_يكسبلين": "pyparsing.exceptions.ParseBaseException.explain",
@@ -285,12 +281,12 @@ PYPARSING_CONSTS = {
     "بايبارسنج_كور_كيورد_افتراضي_كيورد_CHARS": "pyparsing.core.Keyword.DEFAULT_KEYWORD_CHARS",
 }
 
-IMPORT_MODULES = ['pyparsing', 'pyparsing.actions', 'pyparsing.common', 'pyparsing.core', 'pyparsing.exceptions', 'pyparsing.helpers', 'pyparsing.results', 'pyparsing.tools.cvt_pyparsing_pep8_names', 'pyparsing.unicode', 'pyparsing.util', 'pyparsing.warnings']
+IMPORT_MODULES = ['pyparsing', 'pyparsing.actions', 'pyparsing.common', 'pyparsing.core', 'pyparsing.exceptions', 'pyparsing.helpers', 'pyparsing.results', 'pyparsing.unicode', 'pyparsing.util']
 IMPORT_CHECK = r"(?<![\w.])(?:pyparsing)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 PYPARSING_HELP = [
-    "# pyparsing - تحليل النصوص وبناء القواعد النحوية",
+    "# pyparsing - مكتبة pyparsing — تحليل النصوص وبناء القواعد النحوية للغة APL",
 ]
 
 _PYPARSING_TOKEN = re.compile(
